@@ -1,7 +1,7 @@
 import os, requests
 
 APP_ID = "774861"  # Project Winter
-WEBHOOK_URL = os.environ["https://discord.com/api/webhooks/1579412999574257765/2h9M6so5IMT9sPiy26r7xZDoTERiDH3kIqpGJy-QqICnVi4oqDLPYELyLCstpla8LCAN"]
+WEBHOOK_URL = os.environ["DISCORD_WEBHOOK_URL"]
 
 r = requests.get(
     "https://store.steampowered.com/api/appdetails",
