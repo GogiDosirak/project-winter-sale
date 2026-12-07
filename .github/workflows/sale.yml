@@ -1,0 +1,16 @@
+name: Steam Sale Check
+on:
+  schedule:
+    - cron: "40 8 * * *"   # 매일 UTC 8시 40분 = 한국시간 오후 5시 40분
+  workflow_dispatch:        # 수동 실행 버튼
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python check_sale.py
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
