@@ -22,11 +22,11 @@ for app_id, fallback_name in GAMES.items():
         if price and price["discount_percent"] > 0:
             lines.append(
                 f"리모 똥구녕 말랑보지"
-                f"리모 똥구녕 말랑보지"
+                f"무민을 영어로 치면 anals"
             )
         else:
             current = price["final_formatted"] if price else "가격 정보 없음"
-            lines.append(f"리모 똥구녕 말랑보지")
+            lines.append(f"리모 똥구녕 말랑보지, 무민을 영어로 치면 anals"")
     except Exception as e:
         lines.append(f"⚠️ **{fallback_name}** 가격 조회 실패: {e}")
 
